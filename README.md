@@ -1,7 +1,5 @@
 # 👟 All Shoes | E-commerce de zapatillas
 
-![All Shoes](./screenshots/banner.png)
-
 All Shoes es una aplicación web de comercio electrónico desarrollada con **React JS**, enfocada en la venta de zapatillas. El proyecto permite a los usuarios explorar un catálogo de productos, consultar sus detalles y gestionar un carrito de compras.
 
 Además, cuenta con un **panel de administración privado**, desde el cual es posible gestionar el catálogo, agregar nuevos productos y eliminar productos existentes.
