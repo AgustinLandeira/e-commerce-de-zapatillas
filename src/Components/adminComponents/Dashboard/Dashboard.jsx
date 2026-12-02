@@ -52,16 +52,16 @@ export const Dashboard = ()=>{
                     <Link className="dashboard-action dashboard-action-primary" to="/admin/productos">
 
                     
-                        <span className="dashboard-action-icon">✏️</span>
-                        <span>Modificar producto</span>
+                        <span className="dashboard-action-icon">🗑️</span>
+                        <span>Eliminar producto</span>
                     </Link>
 
                     <button
                         className="dashboard-action dashboard-action-disabled"
                         disabled
                     >
-                        <span className="dashboard-action-icon">🗑️</span>
-                        <span>Eliminar producto</span>
+                        <span className="dashboard-action-icon">✏️</span>
+                        <span>Modifcar producto</span>
                     </button>
 
                 </div>
