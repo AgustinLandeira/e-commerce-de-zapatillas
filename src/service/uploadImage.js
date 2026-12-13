@@ -1,6 +1,6 @@
-const IMGBB_API_KEY = '771336617f09ef3d7d352f80b54b53de'
+const IMGBB_API_KEY = import.meta.env.VITE_IMGBB_API_KEY//'771336617f09ef3d7d352f80b54b53de'
 
-const ENDPOINT = 'https://api.imgbb.com/1/upload'
+const ENDPOINT = import.meta.env.VITE_ENDPOINT//'https://api.imgbb.com/1/upload'
 
 export const uploadImage = async(file)=>{
 
